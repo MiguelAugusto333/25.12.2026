@@ -1,0 +1,431 @@
+/* ================================
+   CONFIGURAÇÕES GERAIS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+
+/* ================================
+   FUNDO ANIMADO
+================================ */
+
+.fundo-animado {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+
+    background: linear-gradient(-45deg,
+            #310b20,
+            #650d35,
+            #42143f,
+            #FFD166);
+
+    background-size: 400% 400%;
+
+    animation: mudarCores 14s ease infinite;
+}
+
+@keyframes mudarCores {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+}
+
+
+/* ================================
+   CHUVA DE EMOJIS
+================================ */
+
+#chuva-emojis {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.emoji {
+    position: absolute;
+    top: -60px;
+
+    animation: cair linear infinite;
+
+    opacity: 0.8;
+    user-select: none;
+}
+
+@keyframes cair {
+
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.8;
+    }
+
+    90% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* ================================
+   TELAS
+================================ */
+
+.tela {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    position: relative;
+    z-index: 1;
+}
+
+.escondida {
+    display: none;
+}
+
+
+/* ================================
+   CARD INICIAL
+================================ */
+
+.card-surpresa {
+    width: 100%;
+    max-width: 400px;
+
+    padding: 35px 30px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.09);
+
+    border: 1px solid rgba(255, 190, 220, 0.55);
+
+    border-radius: 25px;
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.25),
+        0 0 25px rgba(255, 100, 160, 0.12);
+
+    animation: aparecer 1s ease;
+}
+
+
+/* CORAÇÃO PRINCIPAL */
+
+.coracao {
+    font-size: 65px;
+    color: #ff83b4;
+
+    margin-bottom: 10px;
+
+    animation: pulsar 2s infinite;
+}
+
+@keyframes pulsar {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+}
+
+
+/* TÍTULO */
+
+.card-surpresa h1 {
+    font-family: 'DM Serif Display', serif;
+
+    font-size: 30px;
+    font-weight: 400;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+
+/* DIVISOR */
+
+.divisor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #ff9fc2;
+
+    margin-bottom: 20px;
+
+    font-size: 22px;
+}
+
+.divisor span {
+    width: 65px;
+    height: 2px;
+
+    background: #ff83b4;
+}
+
+
+/* DESCRIÇÃO */
+
+.card-surpresa p {
+    font-size: 14px;
+    line-height: 1.8;
+
+    color: #f5dce7;
+}
+
+.coracao-pequeno {
+    font-size: 25px;
+    color: #ff9fc2;
+
+    margin: 15px 0;
+}
+
+
+/* BOTÃO */
+
+.card-surpresa button {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+    border-radius: 50px;
+
+    background: linear-gradient(90deg,
+            #e75c91,
+            #b92d69);
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 5px 20px rgba(220, 60, 130, 0.3);
+}
+
+.card-surpresa button span {
+    margin-left: 8px;
+}
+
+.card-surpresa button:hover {
+    transform: translateY(-4px) scale(1.02);
+
+    box-shadow: 0 8px 25px rgba(255, 100, 160, 0.4);
+}
+
+.card-surpresa small {
+    display: block;
+
+    margin-top: 20px;
+
+    color: #f3c5d8;
+
+    font-size: 12px;
+}
+
+
+/* ================================
+   TELA DE CARREGAMENTO
+================================ */
+
+.carregamento {
+    text-align: center;
+    max-width: 450px;
+    width: 100%;
+
+    animation: aparecer 0.8s ease;
+}
+
+.coracao-loading {
+    font-size: 65px;
+    color: #ff83b4;
+
+    animation: pulsar 1.2s infinite;
+
+    margin-bottom: 25px;
+}
+
+.carregamento h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 27px;
+    font-weight: 400;
+
+    min-height: 70px;
+}
+
+.carregamento p {
+    color: #f5dce7;
+    font-size: 13px;
+
+    margin-top: 15px;
+}
+
+
+/* BARRA DE PROGRESSO */
+
+.barra-carregamento {
+    width: 100%;
+    height: 6px;
+
+    background: rgba(255, 255, 255, 0.2);
+
+    border-radius: 20px;
+
+    margin-top: 25px;
+
+    overflow: hidden;
+}
+
+#progresso {
+    width: 0%;
+    height: 100%;
+
+    background: #ff8eb9;
+
+    border-radius: 20px;
+
+    transition: width 0.5s ease;
+}
+
+
+/* ================================
+   TELA PRINCIPAL
+================================ */
+
+.conteudo-principal {
+    width: 100%;
+    max-width: 700px;
+
+    text-align: center;
+
+    animation: aparecer 1s ease;
+}
+
+.subtitulo {
+    letter-spacing: 4px;
+    font-size: 12px;
+
+    color: #ffb3ce;
+}
+
+.conteudo-principal h1 {
+    font-family: 'DM Serif Display', serif;
+
+    font-size: clamp(35px, 7vw, 55px);
+
+    margin: 15px 0;
+}
+
+.conteudo-principal p {
+    color: #f5dce7;
+    line-height: 1.8;
+}
+
+.decoracao {
+    font-size: 65px;
+    color: #ff83b4;
+
+    margin: 20px 0;
+}
+
+.aviso {
+    font-size: 13px;
+}
+
+
+/* ================================
+   ANIMAÇÕES GERAIS
+================================ */
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ================================
+   RESPONSIVIDADE
+================================ */
+
+@media (max-width: 480px) {
+
+    .card-surpresa {
+        max-width: 350px;
+        padding: 30px 22px;
+    }
+
+    .card-surpresa h1 {
+        font-size: 26px;
+    }
+
+    .card-surpresa p {
+        font-size: 13px;
+    }
+
+    .carregamento h2 {
+        font-size: 23px;
+    }
+
+}
