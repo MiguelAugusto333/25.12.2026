@@ -1,4 +1,3 @@
-
 /* =================================
    PÁGINA DA LINHA DO TEMPO
 ================================= */
@@ -18,16 +17,12 @@
     z-index: -1;
 
     background: linear-gradient(
-        -45deg,
-        #35105C,
-        #7135A1,
-        #C45A36,
-        #F19A38,
-        #FFD166
+        90deg,
+        #FFD166 0%,
+        #FFD166 48%,
+        #7135A1 52%,
+        #7135A1 100%
     );
-
-    background-size: 400% 400%;
-    animation: mudarCores 14s ease infinite;
 }
 
 .container-historia {
@@ -87,12 +82,10 @@
     width: 3px;
     height: 100%;
 
-    background: linear-gradient(
-        to bottom,
-        #FFD166,
-        #F19A38,
-        #C45A36
-    );
+    background: linear-gradient(to bottom,
+            #FFD166,
+            #F19A38,
+            #C45A36);
 
     left: 50%;
     top: 0;
@@ -119,9 +112,16 @@
     width: 43%;
 }
 
+/* FOTOS VERTICAIS */
+
 .foto-momento {
-    height: 300px;
-    padding: 10px;
+    width: 34%;
+    max-width: 280px;
+
+    aspect-ratio: 3 / 4;
+    height: auto;
+
+    padding: 9px;
 
     background: rgba(255, 255, 255, 0.16);
     border: 1px solid rgba(255, 255, 255, 0.35);
@@ -136,7 +136,9 @@
 .foto-momento img {
     width: 100%;
     height: 100%;
+
     object-fit: cover;
+
     border-radius: 13px;
 }
 
@@ -231,7 +233,7 @@
     backdrop-filter: blur(12px);
 }
 
-.final-historia > span {
+.final-historia>span {
     color: #FFD166;
     font-size: 35px;
 }
@@ -317,7 +319,11 @@
     }
 
     .foto-momento {
-        height: 250px;
+        width: 100%;
+        max-width: 300px;
+        aspect-ratio: 3 / 4;
+        height: auto;
+        align-self: center;
     }
 
     .momento-esquerda .foto-momento,
