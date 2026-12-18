@@ -1,14 +1,24 @@
 /* =========================================
-   REFINAMENTO DA NOSSA HISTÓRIA
-   Mantendo a identidade amarelo + roxo
+REFINAMENTO DA NOSSA HISTÓRIA
+Mantendo a identidade amarelo + roxo
 ========================================= */
-
 /* FUNDO */
 
 .pagina-historia {
     background: #FFD166;
     color: #fff;
     overflow-x: hidden;
+    animation: aparecer 0.4s ease-out forwards;
+}
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transition: translateY(12px);
+    }
+    to{
+        opacity: 1;
+        transition: translateY(0);
+    }
 }
 
 .pagina-historia .fundo-animado {

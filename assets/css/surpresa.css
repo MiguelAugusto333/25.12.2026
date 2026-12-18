@@ -1,0 +1,202 @@
+
+/* =====================================
+   ÚLTIMA PÁGINA - SURPRESA FINAL
+===================================== */
+
+.pagina-surpresa {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 15px;
+}
+
+.pagina-surpresa .fundo-animado {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        90deg,
+        #FFD166 0%,
+        #FFD166 47%,
+        #E5B16F 49%,
+        #A77BC1 52%,
+        #7135A1 55%,
+        #7135A1 100%
+    );
+}
+
+.surpresa-container {
+    width: 100%;
+    max-width: 570px;
+    padding: 45px 40px;
+
+    text-align: center;
+
+    background: rgba(53, 16, 92, 0.93);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 28px;
+
+    box-shadow: 0 20px 60px rgba(53, 16, 92, 0.25);
+    backdrop-filter: blur(15px);
+
+    animation: aparecer 1s ease;
+}
+
+.surpresa-etiqueta {
+    color: #FFD166;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.surpresa-coracao {
+    color: #FFD166;
+    font-size: 35px;
+    margin-top: 20px;
+}
+
+.surpresa-container h1 {
+    color: #FFF5DC;
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(35px, 6vw, 48px);
+    margin: 12px 0;
+}
+
+.surpresa-introducao {
+    color: #FFD166;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* PRESENTE */
+
+.presente {
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.laco {
+    font-size: 45px;
+    margin-bottom: -8px;
+    z-index: 2;
+}
+
+.caixa-presente {
+    position: relative;
+
+    width: 125px;
+    height: 110px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #A77BC1, #7135A1);
+    border: 2px solid #FFD166;
+    border-radius: 12px;
+
+    font-size: 45px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.fita-vertical {
+    position: absolute;
+    width: 17px;
+    height: 100%;
+    background: #FFD166;
+}
+
+.fita-horizontal {
+    position: absolute;
+    width: 100%;
+    height: 17px;
+    background: #FFD166;
+}
+
+/* MENSAGEM */
+
+.mensagem-surpresa {
+    margin: 25px 0;
+}
+
+.mensagem-surpresa h2 {
+    color: #FFD166;
+    font-family: 'DM Serif Display', serif;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.mensagem-surpresa p {
+    color: #F4EAFB;
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* BOTÃO */
+
+.botao-surpresa {
+    width: 100%;
+    max-width: 340px;
+    padding: 16px 20px;
+
+    background: linear-gradient(90deg, #7135A1, #A263BA);
+    color: white;
+
+    border: 1px solid #FFD166;
+    border-radius: 50px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-surpresa span {
+    margin-right: 8px;
+}
+
+.botao-surpresa:hover {
+    transform: translateY(-4px);
+    background: linear-gradient(90deg, #8245B2, #B47ACA);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.surpresa-rodape {
+    color: #E8D8F4;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+/* CELULAR */
+
+@media (max-width: 500px) {
+
+    .surpresa-container {
+        padding: 35px 23px;
+    }
+
+    .surpresa-container h1 {
+        font-size: 35px;
+    }
+
+    .mensagem-surpresa h2 {
+        font-size: 22px;
+    }
+
+    .mensagem-surpresa p {
+        font-size: 13px;
+    }
+
+    .botao-surpresa {
+        font-size: 13px;
+    }
+}
