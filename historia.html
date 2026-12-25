@@ -1,158 +1,272 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="./assets/css/historia.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./assets/css/historia.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <title>Nossa História ♡</title>
 </head>
 <body class="pagina-historia">
+    <!-- TELA DE CARREGAMENTO DA SURPRESA FINAL -->
+    <div id="telaCarregamentoFinal" class="tela-final escondida">
+    <div class="carregamento-final">
+        <div class="coracao-final">♡</div>
+        <h2 id="fraseLoadingFinal">
+            Preparando sua última surpresa...
+        </h2>
+        <div class="barra-final">
+            <div id="progressoFinal"></div>
+        </div>
+        <p>Quase tudo pronto... ❤️</p>
+    </div>
+    </div>
     <div class="fundo-animado"></div>
     <main class="container-historia">
-        <!-- CABEÇALHO -->
-        <header class="cabecalho-historia">
-            <span class="subtitulo">UM PEQUENO PEDACINHO DE NÓS</span>
-            <h1>Nossa História</h1>
-            <p>
-                Três meses de momentos, sorrisos e lembranças
-                que quero guardar para sempre.
+    <!-- CABEÇALHO -->
+    <header class="cabecalho-historia">
+        <span class="subtitulo">UM PEQUENO PEDACINHO DE NÓS</span>
+        <h1>Nossa História</h1>
+        <p>
+            Três meses de momentos, sorrisos e lembranças que quero guardar para
+            sempre.
+        </p>
+        <span class="coracao-titulo">♡</span>
+    </header>
+    <!-- LINHA DO TEMPO -->
+    <section class="linha-do-tempo">
+        <!-- MOMENTO 1 -->
+        <article class="momento momento-esquerda">
+        <div class="foto-momento" data-aos="fade-right">
+            <img
+                src="./assets/img/quando eu te conheci.jpeg"
+                alt="Quando nos conhecemos"
+            />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-left">
+            <span class="data">17 DE ABRIL</span>
+            <h2>Onde tudo começou...</h2>
+            <p>Bem... 17 de abril. Foi quando Deus me preparou para receber o maior presente da minha vida. <br>
+            Uma história tão quanto engraçada, se conhecemos a partir de uma resenha na casa da Bia DalDal. Tudo ja estava planejado para 
+            nós se conhecermos e, no fim, ficando. Lembro quando cheguei 18:00 na resenha ansiosamente à sua espera, nervoso? Muito, mas 
+            acabou sendo uma história muito engraçada e, também, amorosa.
             </p>
-            <span class="coracao-titulo">♡</span>
-        </header>
-        <!-- LINHA DO TEMPO -->
-        <section class="linha-do-tempo">
-            <!-- MOMENTO 1 -->
-            <article class="momento momento-esquerda">
-                <div class="foto-momento">
-                    <img src="./assets/img/quando eu te conheci.jpeg" alt="Nossa primeira lembrança">
-                </div>
-                <div class="marcador">
-                    ♡
-                </div>
-                <div class="texto-momento">
-                    <span class="data">17 de Abril</span>
-                    <h2>Onde tudo começou...</h2>
-                    <p>
-                        Nesse dia, foi quando eu conheci a pessoa mais importante da minha vida...
-                        <br>Lembro quando a bia DalDal me chamou para essa resenha para te conhecer, eu não tinha
-                        noção nenhuma de como era a pessoa que eu ia encontrar, porém mesmo sem ter alguma noção, eu acabei indo para
-                        essa resenha, no fim disso tudo, eu encontrei a pessoa na qual eu posso chamar de "meu lugar favorito" e de 
-                        "Minha namorada". Apesar de tudo isso, passamos algumas vergonhas kkkk.
-                    </p>
-                </div>
-            </article>
-            <!-- MOMENTO 2 -->
-            <article class="momento momento-direita">
-                <div class="foto-momento">
-                    <img src="./assets/img/" alt="Um momento especial">
-                </div>
-                <div class="marcador">
-                    ♡
-                </div>
-                <div class="texto-momento">
-                    <span class="data">NOSSOS PRIMEIROS MOMENTOS</span>
-                    <h2>Cada vez mais próximos</h2>
-                    <p>
-                        Aos poucos, fomos criando nossas próprias
-                        lembranças, compartilhando conversas,
-                        risadas e momentos que fizeram tudo valer a pena.
-                    </p>
-                </div>
-            </article>
-            <!-- MOMENTO 3 -->
-            <article class="momento momento-esquerda">
-                <div class="foto-momento">
-                    <img src="./assets/img/" alt="Um dia inesquecível">
-                </div>
-                <div class="marcador">
-                    ♡
-                </div>
-                <div class="texto-momento">
-                    <span class="data">UM DIA ESPECIAL</span>
-                    <h2>Um dos meus favoritos</h2>
-                    <p>
-                        Existem momentos que parecem simples,
-                        mas que acabam se tornando inesquecíveis.
-                        Esse é um deles.
-                    </p>
-                </div>
-            </article>
-            <article class="momento momento-direita">
-                <div class="foto-momento">
-                    <img src="./assets/img/" alt="Um momento especial">
-                </div>
-                <div class="marcador">
-                    ♡
-                </div>
-                <div class="texto-momento">
-                    <span class="data">NOSSOS PRIMEIROS MOMENTOS</span>
-                    <h2>Cada vez mais próximos</h2>
-                    <p>
-                        Aos poucos, fomos criando nossas próprias
-                        lembranças, compartilhando conversas,
-                        risadas e momentos que fizeram tudo valer a pena.
-                    </p>
-                </div>
-            </article>
-            <article class="momento momento-esquerda">
-                <div class="foto-momento">
-                    <img src="./assets/img/" alt="Um dia inesquecível">
-                </div>
-                <div class="marcador">
-                    ♡
-                </div>
-                <div class="texto-momento">
-                    <span class="data">UM DIA ESPECIAL</span>
-                    <h2>Um dos meus favoritos</h2>
-                    <p>
-                        Existem momentos que parecem simples,
-                        mas que acabam se tornando inesquecíveis.
-                        Esse é um deles.
-                    </p>
-                </div>
-            </article>
-            <!-- MOMENTO 3 MESES -->
-            <article class="momento momento-direita">
-                <div class="foto-momento">
-                    <img src="./assets/img/foto4.jpg" alt="Três meses juntos">
-                </div>
-                <div class="marcador">
-                    ♡
-                </div>
-                <div class="texto-momento">
-                    <span class="data">25 DE DEZEMBRO</span>
-                    <h2>Três meses de nós</h2>
-                    <p>
-                        Hoje comemoramos mais um capítulo da nossa
-                        história. E, entre tantos momentos, o que
-                        mais importa é saber que ainda temos muitos
-                        outros pela frente.
-                    </p>
-                </div>
-            </article>
-        </section>
-        <!-- MENSAGEM FINAL -->
-        <section class="final-historia">
+        </div>
+        </article>
+        <!-- MOMENTO 2 -->
+        <article class="momento momento-direita">
+        <div class="foto-momento"data-aos="fade-left" >
+            <img src="./assets/img/20 de abril.jpeg" alt="20 de abril" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-right">
+            <span class="data">20 DE ABRIL</span>
+            <h2>Nosso primeiro encontro</h2>
+            <p>
+            3 dias depois de nós se conhecermos, já tivemos o nosso primeiro encontro que acabou sendo na praia. <br>
+            Nervoso? Com certeza, mas feliz por estar ao seu lado naquele momento. A gente ainda não se conhecia direito, mas posso dizer que 
+            esse dia foi perfeito para que descobrissemos mais sobre cada um, e, como o nosso caminho se trilharia a partir do dia 20 de Abril.
+            </p>
+        </div>
+        </article>
+        <!-- MOMENTO 3 -->
+        <article class="momento momento-esquerda">
+        <div class="foto-momento" data-aos="fade-right">
+            <img src="./assets/img/17 de maio.jpeg" alt="17 de maio" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-left">
+            <span class="data">17 DE MAIO</span>
+            <h2>Nosso primeiro aniversário de XV juntos</h2>
+            <p>Nosso primeiro XV... Posso dizer que foi um dos dias mais legais do ano. Celebrando o aniversário da nossa amiga Dodó foi uma 
+            das coisas mais legais desse ano, ainda mais acompanhado por essa mulher linda. Se divertimos muito, dançamos muito e tudo isso com a 
+            presença de cada um.</p>
+        </div>
+        </article>
+        <!-- MOMENTO 4 -->
+        <article class="momento momento-direita">
+        <div class="foto-momento" data-aos="fade-left">
+            <img src="./assets/img/12 de junho.jpeg" alt="12 de junho" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-right">
+            <span class="data">12 DE JUNHO</span>
+            <h2>Nosso primeiro dia dos namorados juntos.</h2>
+            <p>O nosso primeiro dia dos namorados comemorando essa data. Para mim o dia dos namorados não era uma data importante, porém, agora
+            virou uma data super especial para demonstrar o quanto o amor é importante nas nossas vidas e o quanto é especial ter alguém que você possa 
+            confiar, amar e dividir momentos especiais. Com você, pude descobrir o quanto esse dia é importante e como é bom amar alguém.
+            </p>
+        </div>
+        </article>
+        <!-- MOMENTO 5 -->
+        <article class="momento momento-esquerda">
+        <div class="foto-momento" data-aos="fade-right">
+            <img src="./assets/img/13 de junho.jpeg" alt="13 de junho" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-left">
+            <span class="data">13 DE JUNHO</span>
+            <h2>Dia da estreia do Brasil na Copa</h2>
+            <p>Nesse dia, você decidiu fazer uma mini resenha para ver a estreia do Brasil na Copa. Chamou os nossos amigos para ver celebrar 
+            o dia com amizade, felicidade e diversão. Esse dia também marcou para se conhecermos cada vez mais.
+            </p>
+        </div>
+        </article>
+        <!-- MOMENTO 6 -->
+        <article class="momento momento-direita">
+        <div class="foto-momento" data-aos="fade-left">
+            <img src="./assets/img/6 de julho.jpeg" alt="6 de julho" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-right">
+            <span class="data">6 DE JULHO</span>
+            <h2>O seu Aniversário</h2>
+            <p>O grandioso dia do seu aniversário... <br>
+            Eu tava tão nervoso quanto você, afinal, era a minha primeira vez conhecendo a sua familia inteira, pensava no inicio do dia 
+            como que eu iria agir no momento. Quando chegou a hora do seu aniversário (18:00) eu fique com muita ansiedade e nervoso ao mesmo tempo kkk, mas,
+            chegando na sua casa, fui ficando mais tranquilo e calmo. Conheci toda a sua familia e fomos para o seu aniversário. Nesse mesmo dia, foi quando
+            a gente sem querer acabou se revelando ao mundo que estavámos juntos kkkk. Foi um dia muito especial para mim, comemorar o aniversário da pessoa que 
+            estava mudando a minha vida da cabeça aos pés.</p>
+        </div>
+        </article>
+        <!-- MOMENTO 7 -->
+        <article class="momento momento-esquerda">
+        <div class="foto-momento" data-aos="fade-right">
+            <img src="./assets/img/8 de agosto.jpeg" alt="8 de agosto" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-left">
+            <span class="data">8 DE AGOSTO</span>
+            <h2>Mais uma memória favorita</h2>
+            <p>O dia da festa fantasia. Esse dia foi extremamente legal e fomos fantasiados de pikachu e ash, um dos meus desenhos favoritos, que era pokemon.
+            Lembro do sufoco que passamos para montar as fantasias, pois deixamos tudo de ultima hora kkkk, porém, no fim, arrasamos nas nossas fantasias e 
+            se divertimos muito.
+            </p>
+        </div>
+        </article>
+        <!-- MOMENTO 8 -->
+        <article class="momento momento-direita">
+        <div class="foto-momento"data-aos="fade-left">
+            <img src="./assets/img/28 de agosto.jpeg" alt="28 de agosto" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-right">
+            <span class="data">28 DE AGOSTO</span>
+            <h2>Entre risadas e carinho</h2>
+            <p>Foi um dia que a gente passou em familia junto com a sua priminha Luísa. Foi um dia especial para mim, porque lembro que estava sua familia inteira e passamos o dia inteiro brincando no seu apartamento.</p>
+        </div>
+        </article>
+        <!-- MOMENTO 9 -->
+        <article class="momento momento-esquerda">
+        <div class="foto-momento" data-aos="fade-right">
+            <img
+                src="./assets/img/25 de setembro2026.jpeg"
+            alt="25 de setembro"
+            />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento"data-aos="fade-left">
+            <span class="data">25 DE SETEMBRO</span>
+            <h2>Dia do pedido de namoro</h2>
+            <p>O dia tão aguardado... <br>
+            Nesse dia, foi quando eu pedi a sua mão em namoro. Eu tava nervoso de que se daria certo tudo que tinha planejado, mas, no fim, tudo foi extremamnete perfeito.
+            O que tava mais dificil de acontecer era tempo, pois estava em uma semana onde quase todos os dias eram de chuva, porém, no dia 25, sexta-feira, fez um sol tão lindo para 
+            um dia tão quanto especial. Lembro que no inicio eu chamei você para dar um rolê para a gente tirar fotos com as nossas camêras, mas havia algo muito maior do que só "tirar fotos"
+            Já fazia muito tempo que estava planejando fazer esse pedido de namoro, e, finalmente saiu, ainda mais a sorte de dar tudo certo para a pessoa mais especial da minha vida.</p>
+        </div>
+        </article>
+        <!-- MOMENTO 10 -->
+        <article class="momento momento-direita">
+        <div class="foto-momento"data-aos="fade-left">
+            <img src="./assets/img/18 de outubro.jpeg" alt="18 de outubro" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-right">
+            <span class="data">18 DE OUTUBRO</span>
+            <h2>XV da baldin</h2>
+            <p>Essa foi mais uma daquelas noites que eu queria guardar para sempre. Poder estar ao seu lado, compartilhar momentos, tirar fotos e viver mais uma experiência juntos tornou tudo ainda mais especial. E,
+            no meio de tantas coisas que aconteceram naquela noite, minha parte favorita continua sendo ter você comigo</p>
+        </div>
+        </article>
+        <!-- MOMENTO 11 -->
+        <article class="momento momento-esquerda">
+        <div class="foto-momento" data-aos="fade-right">
+            <img src="./assets/img/5 de novembro.jpeg" alt="5 de novembro"/>
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-left">
+            <span class="data">5 DE NOVEMBRO</span>
+            <h2>Viagem do Beto Carreiro</h2>
+            <p>Esse dia foi uma mistura de diversão, risadas e momentos que vou
+            guardar com muito carinho. Poder conhecer lugares, aproveitar cada atração e viver tantas experiências ao seu lado tornou tudo ainda mais especial. No fim, percebi que não importa tanto o lugar onde estamos, mas sim a companhia que temos.
+            E não poderia ter escolhido companhia melhor para viver essas aventuras.</p>
+        </div>
+        </article>
+        <!-- MOMENTO 12 -->
+        <article class="momento momento-direita">
+        <div class="foto-momento" data-aos="fade-left">
+            <img src="./assets/img/21deNovembro.jpeg" alt="21 de novembro" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-right">
+            <span class="data">21 DE NOVEMBRO</span>
+            <h2>Aniversário do meu pai</h2>
+            <p>Esse dia foi especial por poder compartilhar mais um momento importante da minha vida 
+            com você. Ver você junto da minha família, participando das comemorações e fazendo parte desses pequenos momentos significa muito para mim. São ocasiões assim que me fazem perceber como é bom poder incluir você em
+            tantas partes da minha vida. Quero guardar não apenas essa foto, mas tudo o que ela representa.</p>
+        </div>
+        </article>
+        <article class="momento momento-esquerda">
+        <div class="foto-momento" data-aos="fade-right">
+            <img src="./assets/img/dia 12 de dezembro XV da paiva.jpeg" alt="5 de novembro" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-left">
+            <span class="data">12 de Dezembro</span>
+            <h2>XV da Paiva</h2>
+            <p>Mais um aniversário de XV que acabou se tornando uma lembrança especial para mim. Entre fotos, brincadeiras e momentos inesperados, ter você ao meu lado tornou tudo ainda melhor. Talvez para outras pessoas tenha sido apenas mais uma festa, mas para mim ficou registrada
+            como mais um pedacinho da nossa história.</p>
+        </div>
+        </article>
+        <article class="momento momento-direita">
+        <div class="foto-momento"data-aos="fade-left">
+            <img src="./assets/img/dia da sua formatura 15 de dezembro.jpeg" alt="21 de novembro" />
+        </div>
+        <div class="marcador">♡</div>
+        <div class="texto-momento" data-aos="fade-right">
+            <span class="data">15 de dezembro</span>
+            <h2>Um dia de orgulho e felicidade</h2>
+            <p>Sua formatura de Nono ano... <br>Esse foi um daqueles dias em que eu queria guardar 
+            cada detalhe. Ver você vivendo uma conquista tão importante e poder estar ao seu lado para compartilhar esse momento foi muito especial. Tenho muito orgulho de você e fico feliz por ter participado de mais uma lembrança tão bonita da
+            sua história.</p>
+        </div>
+        </article>
+    </section>
+    <!-- MENSAGEM FINAL -->
+    <section class="final-historia">
+        <span>♡</span>
+        <h2>E isso é só o começo...</h2>
+        <p>
+            Obrigado por fazer parte dos meus dias e por tornar tantos momentos
+            especiais. Que essa seja apenas uma pequena parte de tudo que ainda
+            vamos viver.
+        </p>
+        <button id="btnSurpresaFinal">
+            Ainda tem mais uma surpresa...
             <span>♡</span>
-            <h2>E isso é só o começo...</h2>
-            <p>
-                Obrigado por fazer parte dos meus dias e por tornar
-                tantos momentos especiais. Que essa seja apenas
-                uma pequena parte de tudo que ainda vamos viver.
-            </p>
-            <button onclick="window.location.href='./surpresa.html'">
-                Ainda tem mais uma surpresa...
-                <span>♡</span>
-            </button>
-        </section>
-        <footer class="rodape-historia">
-            Feito com carinho ♡
-        </footer>
+        </button>
+    </section>
+    <footer class="rodape-historia">Feito com carinho ♡</footer>
     </main>
+    <script src="./assets/js/historia.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+    AOS.init(); </script>
 </body>
 </html>

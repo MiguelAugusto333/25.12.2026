@@ -3,6 +3,16 @@ REFINAMENTO DA NOSSA HISTÓRIA
 Mantendo a identidade amarelo + roxo
 ========================================= */
 /* FUNDO */
+/* TRANSIÇÃO ENTRE AS PÁGINAS */
+
+body {
+    opacity: 1;
+    transition: opacity 0.8s ease;
+}
+
+body.saindo {
+    opacity: 0;
+}
 
 .pagina-historia {
     background: #FFD166;
@@ -559,5 +569,120 @@ Mantendo a identidade amarelo + roxo
         top: 15px;
 
         transform: none;
+    }
+}
+/* ==================================
+   CARREGAMENTO DA SURPRESA FINAL
+================================== */
+
+.tela-final {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #FFD166,
+        #F19A38,
+        #A77BC1,
+        #7135A1
+    );
+
+    opacity: 1;
+    animation: aparecerFinal 0.8s ease;
+}
+
+.tela-final.escondida {
+    display: none;
+}
+
+.carregamento-final {
+    width: 90%;
+    max-width: 450px;
+    padding: 40px 30px;
+
+    text-align: center;
+    color: white;
+
+    background: rgba(53, 16, 92, 0.75);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 25px;
+
+    animation: subirFinal 0.8s ease;
+}
+
+.coracao-final {
+    font-size: 65px;
+    margin-bottom: 20px;
+
+    animation: pulsarFinal 1.2s infinite;
+}
+
+.carregamento-final h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.carregamento-final p {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.barra-final {
+    width: 100%;
+    height: 9px;
+
+    background: rgba(255,255,255,0.25);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressoFinal {
+    width: 0%;
+    height: 100%;
+
+    background: #FFD166;
+    border-radius: 20px;
+
+    transition: width 0.5s ease;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes pulsarFinal {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes aparecerFinal {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes subirFinal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
